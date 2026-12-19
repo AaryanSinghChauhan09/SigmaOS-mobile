@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mobile-maintenance
-description: Maintain SigmaOS-mobile (system): Mobile component for SigmaOS
+description: "Maintain SigmaOS-mobile (system): Mobile component for SigmaOS"
 ---
 
 # SigmaOS-mobile Maintenance & Parity Skill
