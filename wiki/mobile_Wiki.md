@@ -1,6 +1,6 @@
 # SigmaOS-mobile Component Wiki
 
-Mobile component for SigmaOS
+mobile/phone device detection plus backend dispatch
 
 ## Component contract
 
