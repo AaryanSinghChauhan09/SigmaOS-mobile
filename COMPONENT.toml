@@ -3,7 +3,7 @@ name = "SigmaOS-mobile"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Mobile component for SigmaOS"
+description = "mobile/phone device detection plus backend dispatch"
 upstream = []
 
 [contract]
