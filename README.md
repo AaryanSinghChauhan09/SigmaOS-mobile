@@ -1,6 +1,6 @@
 # SigmaOS-mobile
 
-- **Description:** Mobile component for SigmaOS
+- **Description:** mobile/phone device detection plus backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~402 non-empty LOC
 - **Tests:** `tests/` present
