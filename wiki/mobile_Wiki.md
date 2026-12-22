@@ -4,7 +4,7 @@ mobile/phone device detection plus backend dispatch
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-mobile`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
